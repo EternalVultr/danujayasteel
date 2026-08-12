@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             
             // Pengaturan Nomor WhatsApp dan Pesan Otomatis
-            const phoneNumber = "6281234567890"; // Ganti dengan nomor WhatsApp bengkel Anda (gunakan 62)
+            const phoneNumber = "6285173206193"; // Ganti dengan nomor WhatsApp bengkel Anda (gunakan 62)
             const message = `Halo Wira Konstruksi, saya tertarik untuk memesan atau berkonsultasi mengenai *${productName}*. Bisa minta informasi lebih lanjut?`;
             
             // Membuat link WhatsApp dengan teks yang sudah di-encode
