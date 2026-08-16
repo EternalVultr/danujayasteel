@@ -43,9 +43,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
             
-            // Pengaturan Nomor WhatsApp dan Pesan Otomatis
-            const phoneNumber = "6285173206193"; // Ganti dengan nomor WhatsApp bengkel Anda (gunakan 62)
-            const message = `Halo Wira Konstruksi, saya tertarik untuk memesan atau berkonsultasi mengenai *${productName}*. Bisa minta informasi lebih lanjut?`;
+            // Pengaturan Nomor WhatsApp dan Pesan Otomatis (Menggunakan nomor flyer Danu Jaya Steel)
+            const phoneNumber = "6285171702548"; 
+            const message = `Halo Danu Jaya Steel, saya tertarik untuk memesan atau berkonsultasi mengenai *${productName}*. Bisa minta informasi lebih lanjut?`;
             
             // Membuat link WhatsApp dengan teks yang sudah di-encode
             const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
@@ -72,5 +72,29 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-});
+    /* ==========================================================================
+       4. POP-UP MODAL PROMO (TAMPIL OTOMATIS SAAT HARAMAN DIMUAT)
+       ========================================================================== */
+    const promoModal = document.getElementById('promoModal');
+    const closeBtn = document.querySelector('.modal-close');
 
+    if (promoModal) {
+        // Tampilkan modal secara otomatis
+        promoModal.style.display = 'flex';
+
+        // Tutup modal ketika tombol X diklik
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => {
+                promoModal.style.display = 'none';
+            });
+        }
+
+        // Tutup modal jika area luar gambar diklik
+        window.addEventListener('click', (e) => {
+            if (e.target === promoModal) {
+                promoModal.style.display = 'none';
+            }
+        });
+    }
+
+});
